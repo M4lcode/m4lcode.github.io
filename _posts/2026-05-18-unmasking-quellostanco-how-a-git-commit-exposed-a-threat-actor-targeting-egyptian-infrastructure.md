@@ -1,4 +1,5 @@
 ---
+order: 1
 layout: post
 title: 'Unmasking Quellostanco: How a Git Commit Exposed a Threat Actor Targeting Egyptian Infrastructure (co-authored)'
 description: OSINT Investigation and Identity Reveal for Quellostanco, published on DeXpose blog
