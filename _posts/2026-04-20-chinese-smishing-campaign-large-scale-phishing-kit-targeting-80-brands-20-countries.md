@@ -5,6 +5,7 @@ description: Detailed analysis of a global Chinese smishing campaign, published 
 date: 2026-04-20 10:00:00 +0300
 image: '/images/chinese-smishing-campaign.jpg'
 tags: [smishing, phishing kit, threat actors, infrastructure hunting]
+section: threat-intel
 ---
 
 <html>

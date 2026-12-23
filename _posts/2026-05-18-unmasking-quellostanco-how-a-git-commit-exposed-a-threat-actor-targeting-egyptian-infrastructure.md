@@ -6,6 +6,7 @@ description: OSINT Investigation and Identity Reveal for Quellostanco, published
 date: 2026-05-18 10:00:00 +0300
 image: '/images/quellostanco.jpeg'
 tags: [OSINT, GitHub-Commits, threat actors, identity reveal]
+section: osint-attribution
 ---
 
 <html>

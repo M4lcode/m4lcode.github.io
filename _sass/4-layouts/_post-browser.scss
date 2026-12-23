@@ -1,0 +1,59 @@
+/* Home post filters */
+.post-filter:not([hidden]) {
+  display: flex;
+}
+
+.post-filter {
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+
+  button {
+    padding: 8px 16px;
+    border: 1px solid rgba($white, .18);
+    border-radius: 24px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    color: $light-gray;
+    background: $blue-dark;
+    cursor: pointer;
+
+    &:hover {
+      border-color: $brand-color;
+    }
+
+    &[aria-pressed="true"] {
+      border-color: $brand-color;
+      color: $dark;
+      background: $brand-color;
+    }
+  }
+}
+
+.post-browser {
+  button:focus-visible {
+    outline: 2px solid $brand-color;
+    outline-offset: 3px;
+  }
+
+  .grid__post[hidden] {
+    display: none;
+  }
+
+  &.is-filtered .grid__post {
+    width: calc(100% / 3);
+
+    @media (max-width: $desktop) {
+      width: 50%;
+    }
+
+    @media (max-width: $tablet) {
+      width: 100%;
+    }
+  }
+}
+
+.post-browser__status:empty {
+  margin: 0;
+}

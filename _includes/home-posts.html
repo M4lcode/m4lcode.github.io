@@ -1,0 +1,29 @@
+<div class="post-browser" data-page-size="{{ site.paginate }}">
+  <div class="container">
+    <div class="post-filter" role="group" aria-label="Filter posts by topic" hidden>
+      <button type="button" data-section="" aria-pressed="true" aria-controls="home-posts">All Posts</button>
+      {% for section in site.data.post_sections %}
+        <button type="button" data-section="{{ section.id | escape }}" aria-pressed="false" aria-controls="home-posts">{{ section.label | escape }}</button>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div data-home-featured>
+    {% include featured-posts.html %}
+  </div>
+
+  <div class="container">
+    <p class="post-browser__status" role="status"></p>
+    <div class="row grid" id="home-posts">
+      {% for post in all_posts %}
+        {% include article-content.html %}
+      {% endfor %}
+    </div>
+
+    <div class="load-more-section" data-home-pagination hidden>
+      <button type="button" class="button button--middle" aria-controls="home-posts">Load More</button>
+    </div>
+  </div>
+</div>
+
+<script src="{{ '/js/home-posts.js' | relative_url }}" defer></script>

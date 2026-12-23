@@ -5,6 +5,7 @@ date: 2024-03-15 22:01:35 +0300
 description: Detailed analysis of Matanbuchus Loader, published on Cyber5W blog
 image:  '/images/matanbuchus.jpg'
 tags:   [API Hashing, Stack Strings, malware analysis, Loader, C++]
+section: malware-analysis
 ---
 
 <html>

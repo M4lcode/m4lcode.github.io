@@ -1,0 +1,88 @@
+/* Portfolio */
+.portfolio {
+  margin-bottom: 64px;
+
+  section + section {
+    margin-top: 44px;
+  }
+
+  h2 {
+    margin-bottom: 16px;
+  }
+}
+
+.portfolio__experience,
+.portfolio__certifications {
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.portfolio__experience > li {
+  padding: 14px 18px;
+  border-left: 2px solid $brand-color;
+  border-radius: 0 8px 8px 0;
+  background: $blue-dark;
+}
+
+.portfolio__experience h3,
+.portfolio__experience p {
+  margin: 0;
+}
+
+.portfolio__organization {
+  color: $light-gray;
+  font-weight: 700;
+}
+
+.portfolio__meta {
+  font-size: 14px;
+}
+
+.portfolio__details {
+  margin: 12px 0 0 20px;
+
+  li + li {
+    margin-top: 8px;
+  }
+}
+
+.portfolio__certifications {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  @media (max-width: $mobile) {
+    grid-template-columns: 1fr;
+  }
+
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    height: 100%;
+    padding: 20px;
+    border: 1px solid rgba($white, .14);
+    border-radius: 12px;
+    background: $blue-dark;
+
+    &:focus-visible {
+      outline: 2px solid $brand-color;
+      outline-offset: 3px;
+    }
+  }
+}
+
+.portfolio__credential-code {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: $brand-color;
+}
+
+.portfolio__verify {
+  margin-top: auto;
+  font-size: 14px;
+  color: $gray;
+}

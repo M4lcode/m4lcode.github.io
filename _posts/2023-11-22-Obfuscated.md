@@ -5,6 +5,7 @@ date: 2023-11-22 22:01:35 +0300
 description: Malware Analysis Challenge from Cyber Defenders
 image:  '/images/Obfuscated.jpg'
 tags:   [doc, js, malware analysis, macros]
+section: malware-analysis
 ---
 
 # Obfuscated Challenge Walkthrough
