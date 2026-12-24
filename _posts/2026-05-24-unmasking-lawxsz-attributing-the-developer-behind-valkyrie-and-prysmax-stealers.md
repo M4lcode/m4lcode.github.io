@@ -5,6 +5,7 @@ description: OSINT Investigation and Identity Reveal for Lawxsz, published on De
 date: 2026-05-24 10:00:00 +0300
 image: '/images/Lawxsz.jpeg'
 tags: [OSINT, GitHub-Commits, threat actors, identity reveal]
+section: osint-attribution
 ---
 
 <html>

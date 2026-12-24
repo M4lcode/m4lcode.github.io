@@ -5,6 +5,7 @@ description: Detailed analysis of DarkComet RAT, published on ANY.RUN blog
 date:   2024-10-25 22:01:35 +0300
 image:  '/images/dark.jpg'
 tags:   [RAT, DarkComet, malware analysis]
+section: malware-analysis
 ---
 
 <html>

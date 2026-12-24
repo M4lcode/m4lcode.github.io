@@ -5,6 +5,7 @@ date: 2024-03-21 22:01:35 +0300
 description: Detailed analysis of CryptNet Ransomware, published on Cyber5W blog
 image:  '/images/cryptnet.jpg'
 tags:   [.NET Reactor, Strings Encryption, malware analysis, Ransomware, .NET]
+section: malware-analysis
 ---
 
 <html>

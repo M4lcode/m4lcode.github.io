@@ -5,6 +5,7 @@ date: 2024-04-07 22:01:35 +0300
 description: Detailed analysis of Gafgyt Backdoor, published on Cyber5W blog
 image:  '/images/gafgyt.jpg'
 tags:   [malware analysis, Backdoor, Linux]
+section: malware-analysis
 ---
 <html>
   <head>

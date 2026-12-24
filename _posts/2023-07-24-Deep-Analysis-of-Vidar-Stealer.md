@@ -5,6 +5,7 @@ date: 2023-07-24 22:01:35 +0300
 description: Vidar Stealer Technical Analysis
 image:  '/images/VidarStealer.jpg'
 tags:   [stealer, vidar, malware analysis]
+section: malware-analysis
 ---
 
 # Vidar Stealer Malware Analysis

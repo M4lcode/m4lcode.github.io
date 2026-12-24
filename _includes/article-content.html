@@ -1,4 +1,4 @@
-<div class="article col {% if forloop.index <= 2 and page.url == '/' %}col-6 col-t-12 grid__post animate article--big{% else %}col-4 col-d-6 col-t-12 grid__post animate{% endif %}">
+<div class="article col {% if forloop.index <= 2 and page.url == '/' %}col-6 col-t-12 grid__post animate article--big{% else %}col-4 col-d-6 col-t-12 grid__post animate{% endif %}" data-post-section="{{ post.section | escape }}">
   <div class="article__inner">
 
     {% if post.image %}
@@ -29,13 +29,13 @@
 
         {% if site.data.settings.author.avatar %}
         <div class="article__author">
-          <a href="{{ '/about/' | relative_url }}" aria-label="{{ site.data.settings.author.name }}"><img class="article__author-image lazy" data-src="{{ site.data.settings.author.avatar | relative_url }}" alt="{{ site.data.settings.author.name }}'s Picture"></a>
+          <a href="{{ '/portfolio/' | relative_url }}" aria-label="{{ site.data.settings.author.name }}"><img class="article__author-image lazy" data-src="{{ site.data.settings.author.avatar | relative_url }}" alt="{{ site.data.settings.author.name }}'s Picture"></a>
         </div>
         {% endif %}
 
         <div class="article__bottom-meta">
           {% if site.data.settings.author.name %}
-            <a href="{{ '/about/' | relative_url }}" class="article__author-link">{{ site.data.settings.author.name }}</a>
+            <a href="{{ '/portfolio/' | relative_url }}" class="article__author-link">{{ site.data.settings.author.name }}</a>
           {% endif %}
           {% if post.tags.size >= 1 %}
             <span>in</span>

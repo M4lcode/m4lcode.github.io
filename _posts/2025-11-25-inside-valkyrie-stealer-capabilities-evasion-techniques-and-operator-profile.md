@@ -5,6 +5,7 @@ description: Detailed analysis of Valkyrie Stealer, published on DeXpose blog
 date:   2025-11-25 22:01:35 +0300
 image:  '/images/valkyrie.jpg'
 tags:   [stealer, Encrypted Payload, malware analysis, c++]
+section: malware-analysis
 ---
 
 <html>
