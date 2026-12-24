@@ -1,27 +1,24 @@
 /* Contact Page */
-.form__group {
-  margin-bottom: 20px;
-}
+.contact-action {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 64px;
 
-.form__input {
-  width: 100%;
-  padding: 20px;
-  font-family: $heading-font-family;
-  font-size: 16px;
-  font-weight: 700;
-  border: 2px solid transparent;
-  border-radius: 8px;
-  color: $light-gray;
-  background: $blue-dark;
-  transition: border-color .2s ease-in-out;
-  &::placeholder {
-    color: $white;
-  }
-  &:focus {
-    border-color: $brand-color;
-  }
-}
+  .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding-inline: 24px;
+    border-bottom: 0;
+    white-space: normal;
 
-textarea {
-  resize: vertical;
+    &:hover {
+      color: $dark;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $brand-color;
+      outline-offset: 3px;
+    }
+  }
 }

@@ -83,8 +83,8 @@
 
 .hero__avatar {
   display: block;
-  width: 72px;
-  height: 72px;
+  width: 120px;
+  height: 120px;
   margin: 16px auto;
   padding: 3px;
   border: 2px solid $brand-color;
@@ -92,8 +92,8 @@
   object-fit: cover;
 
   @media (max-width: $mobile) {
-    width: 60px;
-    height: 60px;
+    width: 100px;
+    height: 100px;
   }
 }
 
@@ -101,9 +101,36 @@
   margin-top: 16px;
 }
 
-@media (max-width: $mobile) {
-  .hero--profile .hero__content {
-    top: calc(50% + 32px);
+.hero--profile {
+  margin-bottom: 24px;
+
+  @media (max-width: $mobile) {
+    margin-bottom: 20px;
+  }
+
+  .hero__image {
+    position: absolute;
+    inset: 0;
+    min-height: 0;
+  }
+
+  .hero__content {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 0 auto;
+    padding-top: 186px;
+    padding-bottom: 52px;
+
+    @media (max-width: $desktop) {
+      padding-top: 156px;
+    }
+
+    @media (max-width: $mobile) {
+      padding-top: 132px;
+      padding-bottom: 40px;
+    }
   }
 }
 
