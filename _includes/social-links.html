@@ -1,9 +1,14 @@
-{% if site.data.settings.social %}
+{% if include.hero %}
+  {% assign social_links = site.data.settings.social | where: "hero", true %}
+{% else %}
+  {% assign social_links = site.data.settings.social | where_exp: "profile", "profile.footer != false" %}
+{% endif %}
+{% if social_links.size > 0 %}
 <div class="social">
   <ul class="social__list list-reset">
-    {% for social in site.data.settings.social %}
+    {% for social in social_links %}
     <li class="social__item">
-      <a class="social__link" href="{{ social.link }}" target="_blank" rel="noopener" aria-label="{{ social.name }} link"><i class="{{ social.icon }}"></i></a>
+      <a class="social__link" href="{{ social.link | escape }}" target="_blank" rel="noopener" aria-label="{{ social.name | escape }}"><i class="{{ social.icon }}" aria-hidden="true"></i></a>
     </li>
     {% endfor %}
   </ul>

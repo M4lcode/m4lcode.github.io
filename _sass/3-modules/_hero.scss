@@ -81,6 +81,59 @@
   }
 }
 
+.hero__avatar {
+  display: block;
+  width: 120px;
+  height: 120px;
+  margin: 16px auto;
+  padding: 3px;
+  border: 2px solid $brand-color;
+  border-radius: 50%;
+  object-fit: cover;
+
+  @media (max-width: $mobile) {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+.hero__social {
+  margin-top: 16px;
+}
+
+.hero--profile {
+  margin-bottom: 24px;
+
+  @media (max-width: $mobile) {
+    margin-bottom: 20px;
+  }
+
+  .hero__image {
+    position: absolute;
+    inset: 0;
+    min-height: 0;
+  }
+
+  .hero__content {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 0 auto;
+    padding-top: 186px;
+    padding-bottom: 52px;
+
+    @media (max-width: $desktop) {
+      padding-top: 156px;
+    }
+
+    @media (max-width: $mobile) {
+      padding-top: 132px;
+      padding-bottom: 40px;
+    }
+  }
+}
+
 /* Hero Withou Image */
 .hero-without-image {
   margin: 192px 0 96px;

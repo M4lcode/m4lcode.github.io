@@ -172,6 +172,10 @@
   }
 }
 
+.home-post-grid > .article {
+  flex-grow: 0;
+}
+
 .article__author {
   float: left;
   flex-shrink: 0;

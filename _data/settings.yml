@@ -27,6 +27,7 @@ author:
 hero:
   title: M4lcode
   image: '/images/wallpaper2.jpg'
+  # avatar: '/images/profile.jpg' # Defaults to author.avatar.
   #description: Threat Intelligence Researcher Malware & Threat Intelligence Researcher exploring malware, APT groups, and their campaigns across the wild. own
   description: Malware & Threat Intelligence Researcher exploring malware, APT groups, and their campaigns across the wild.
 
@@ -45,8 +46,9 @@ contact:
 #-------------------------------
 # Footer section
 social:
-- {icon: "fa-brands fa-linkedin", link: "https://www.linkedin.com/in/m4lcode"}
-- {icon: "fa-brands fa-x-twitter", name: "Twitter", link: "https://x.com/m4lcode"}
+- {icon: "fa-brands fa-linkedin", name: "LinkedIn", link: "https://www.linkedin.com/in/m4lcode", hero: true}
+- {icon: "fa-brands fa-x-twitter", name: "X", link: "https://x.com/m4lcode", hero: true}
+- {icon: "fa-brands fa-telegram", name: "Telegram", link: "https://t.me/m4lcode", hero: true, footer: false}
 - {icon: "fa-brands fa-github", name: "Github", link: "https://github.com/M4lcode"}
 # Example of adding a new link to the footer - {icon: "fa-brands fa-mastodon", name: "Mastodon", link: "https://mastodon.social/"}
 # Other icons can be found at https://fontawesome.com/icons
