@@ -81,6 +81,32 @@
   }
 }
 
+.hero__avatar {
+  display: block;
+  width: 72px;
+  height: 72px;
+  margin: 16px auto;
+  padding: 3px;
+  border: 2px solid $brand-color;
+  border-radius: 50%;
+  object-fit: cover;
+
+  @media (max-width: $mobile) {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+.hero__social {
+  margin-top: 16px;
+}
+
+@media (max-width: $mobile) {
+  .hero--profile .hero__content {
+    top: calc(50% + 32px);
+  }
+}
+
 /* Hero Withou Image */
 .hero-without-image {
   margin: 192px 0 96px;

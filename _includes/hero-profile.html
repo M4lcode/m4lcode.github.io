@@ -1,0 +1,18 @@
+{% assign hero = site.data.settings.hero %}
+{% assign avatar = hero.avatar | default: site.data.settings.author.avatar %}
+
+{% if hero.title %}
+  <h1 class="hero__title">{{ hero.title }}</h1>
+{% endif %}
+
+{% if avatar %}
+  <img class="hero__avatar" src="{{ avatar | relative_url }}" alt="{{ site.data.settings.author.name | escape }}" width="72" height="72">
+{% endif %}
+
+{% if hero.description %}
+  <p class="hero__desc">{{ hero.description }}</p>
+{% endif %}
+
+<div class="hero__social">
+  {% include social-links.html hero=true %}
+</div>
